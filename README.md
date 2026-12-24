@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm Rohit Jadhav 👋</h1>
+<h1 align="center">Hi, I'm Rohit Jadhav</h1>
 
 <p align="center">
   AI/ML Developer · Java &amp; Python Backend Developer · MCA (Data Science)
